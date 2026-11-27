@@ -9,7 +9,8 @@ Last updated: 2026-11-27.
 
 | # | Item | Decision / Status | Owner |
 |---|------|-------------------|-------|
-| 1 | **Photos** — before/after of jobs (cars, + boat/plane if any), studio, founder | Client checking his gallery for usable photos. Send via Drive/WeTransfer (originals, landscape). | Client |
+| 1 | **Photos** | IN PROGRESS. ✅ **Works page done** — 14 real photos (incl. a jet for SKY) extracted from client's CapCut video, graded + placed in the 3D orbit gallery. Raw stills saved in `design/photos/raw/`, graded in `design/photos/works/`. **Still needed:** studio/process page photos, founder portrait, landing-page filmstrip photos, true before/after pairs (none in batch 1). | Client → us |
+| 1b | **Service video clips** — short clips per service (Detailing, Ceramic, Correction, Restoration) | NEXT UP (client gathering). To drop into Services/Process pages. | Client |
 | 2 | **Hero video** — short 10–20s treated clip for homepage top | Client will send later. | Client |
 | 3 | **Founder** — first name, 3–4 sentence story, portrait photo, handwritten signature (for "Estúdio" page, replaces `[Nome]` placeholder) | Later. | Client |
 | 4 | **Prices** | **DECISION: NO prices displayed.** Premium/luxury positioning — pricing is quote-on-assessment, shown through the site's feel, not numbers. *(This reverses the earlier "a partir de €…" spec.)* | ✅ Decided |
