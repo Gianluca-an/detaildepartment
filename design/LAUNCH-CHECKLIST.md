@@ -1,0 +1,57 @@
+# Detail Department — Launch Checklist
+
+Working tracker for taking the site from mockup → live. We work through these one by one.
+Last updated: 2026-11-27.
+
+---
+
+## A. Content to collect (from client)
+
+| # | Item | Decision / Status | Owner |
+|---|------|-------------------|-------|
+| 1 | **Photos** — before/after of jobs (cars, + boat/plane if any), studio, founder | Client checking his gallery for usable photos. Send via Drive/WeTransfer (originals, landscape). | Client |
+| 2 | **Hero video** — short 10–20s treated clip for homepage top | Client will send later. | Client |
+| 3 | **Founder** — first name, 3–4 sentence story, portrait photo, handwritten signature (for "Estúdio" page, replaces `[Nome]` placeholder) | Later. | Client |
+| 4 | **Prices** | **DECISION: NO prices displayed.** Premium/luxury positioning — pricing is quote-on-assessment, shown through the site's feel, not numbers. *(This reverses the earlier "a partir de €…" spec.)* | ✅ Decided |
+| 5 | **Contacts** — phone, WhatsApp, email, address (+ pick-up/drop-off?), NIF + company name, Instagram, opening hours | Working on now — client gathering. | Client → us |
+
+### Notes on the pricing decision
+- Site currently shows **no prices anywhere** — already aligned, nothing to remove.
+- Keep the FAQ line about giving an *estimate after seeing the car in person* — it reinforces the premium, bespoke positioning without quoting numbers.
+- Services page uses tap-to-explain descriptions (what each service does), **not** price tiers. Good as-is.
+
+---
+
+## B. Functional work (us — mostly ready to build)
+- [ ] **Working contact form** — currently submits nowhere. Needs a backend (Formspree or host email).
+- [ ] **WhatsApp + call buttons** — wire "Marcar avaliação" and add a floating WhatsApp button. *(Needs the WhatsApp number from item 5.)*
+- [ ] **Google Maps embed** on the Contact page (replace the decorative dotted map). *(Needs the address.)*
+
+## C. Legal (Portugal / RGPD)
+- [ ] Cookie consent banner.
+- [ ] Privacidade + Cookies pages (real content).
+- [ ] NIF + company name in footer. *(Needs item 5.)*
+- [ ] Livro de Reclamações link — already present.
+
+## D. SEO & sharing (us — ready to build)
+- [ ] Real page titles + meta descriptions (PT/EN), targeting "detalhe automóvel Lisboa" etc.
+- [ ] Social/Open Graph share image (for WhatsApp/Instagram link previews).
+- [ ] Favicon, sitemap.xml, robots.txt.
+- [ ] Google Business Profile (client action — biggest local-visibility win).
+
+## E. Performance / mobile (us — before public launch)
+- [ ] Lighter fallback for the WebGL molten hero on phones (reduce lag/battery drain).
+- [ ] Image optimization + lazy-load once real photos arrive.
+
+## F. Production build & hosting
+- [ ] Decide: keep polished static HTML, or do the Next.js production build (editable content).
+- [ ] Domain: `detaildepartment.pt` is **Expired**, with two **Pending** registrations on Dominios.pt — resolve/activate (check Billing, confirm which registration is valid with Support).
+- [ ] Hosting: no plan yet on Dominios.pt — buy an Alojamento plan (cPanel) **or** point the domain at a free host (Cloudflare/GitHub Pages).
+- [ ] SSL (https) once hosted.
+- [ ] Chosen theme to publish: **Charcoal** (black + gold). Grey variants kept as reference.
+
+---
+
+## Current live preview
+- GitHub Pages (free): `https://gianluca-an.github.io/detaildepartment/` (colour chooser + 6 versions).
+- Charcoal deploy package ready: `detaildepartment-charcoal-LIVE.zip`.
