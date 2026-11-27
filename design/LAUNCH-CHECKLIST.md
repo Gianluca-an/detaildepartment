@@ -13,7 +13,7 @@ Last updated: 2026-11-27.
 | 2 | **Hero video** — short 10–20s treated clip for homepage top | Client will send later. | Client |
 | 3 | **Founder** — first name, 3–4 sentence story, portrait photo, handwritten signature (for "Estúdio" page, replaces `[Nome]` placeholder) | Later. | Client |
 | 4 | **Prices** | **DECISION: NO prices displayed.** Premium/luxury positioning — pricing is quote-on-assessment, shown through the site's feel, not numbers. *(This reverses the earlier "a partir de €…" spec.)* | ✅ Decided |
-| 5 | **Contacts** — phone, WhatsApp, email, address (+ pick-up/drop-off?), NIF + company name, Instagram, opening hours | Working on now — client gathering. | Client → us |
+| 5 | **Contacts** | Mostly DONE & wired into site. ✅ WhatsApp +351 916 729 101 · ✅ Call +351 966 196 616 · ✅ Email mrcaploures@gmail.com · ✅ Address R. São Tomé 25, 2685-373 Prior Velho · ✅ Instagram @mrcaploures · ✅ Facebook /mrcaploures. **Still needed:** NIF + company name (footer), opening hours, confirm pick-up/drop-off offered. | Client → us |
 
 ### Notes on the pricing decision
 - Site currently shows **no prices anywhere** — already aligned, nothing to remove.
