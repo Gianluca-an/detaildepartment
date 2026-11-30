@@ -43,6 +43,10 @@ h1{font-family:Fraunces;font-weight:500;letter-spacing:-.02em;font-size:clamp(2.
 .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(var(--g),.12)}
 .submit{position:relative;z-index:1;background:#f2efe9;color:#0b0a09;border:none;border-radius:8px;padding:14px 28px;font-family:inherit;font-size:.9rem;font-weight:600;cursor:pointer;transition:.25s}
 .submit:hover{background:var(--gold);box-shadow:0 0 34px rgba(var(--g),.4)}
+.formcard{padding:0}
+.ghlform{width:100%;height:760px;border:none;display:block;background:#060605}
+.ghlform[hidden]{display:none}
+@media(max-width:600px){.ghlform{height:1000px}}
 footer{border-top:1px solid var(--line)}
 .flegal{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;padding:24px clamp(20px,5vw,56px);font-size:.74rem;font-weight:300;color:var(--muted)}
 .flegal a{color:inherit;text-decoration:none;transition:.3s}.flegal a:hover{color:var(--gold-lite)}
@@ -79,15 +83,33 @@ footer{border-top:1px solid var(--line)}
     <div class="addr"><a href="https://www.google.com/maps/search/?api=1&query=R.%20S%C3%A3o%20Tom%C3%A9%2025%2C%202685-373%20Prior%20Velho" target="_blank" rel="noopener">R. São Tomé 25, 2685-373 Prior Velho</a></div>
     <div class="mapwrap"><canvas id="map" width="600" height="320"></canvas><div class="pinlabel" id="pinlabel" data-i18n="ct.pin">Estamos aqui · Prior Velho</div></div>
   </div>
-  <div class="card">
-    <div class="gridbg"></div>
-    <form onsubmit="return false">
-      <div class="field"><label data-i18n="ct.name">Nome</label><input placeholder="João Silva"></div>
-      <div class="field"><label data-i18n="ct.contact">Email ou telefone</label><input placeholder="joao@email.pt"></div>
-      <div class="field"><label data-i18n="ct.car">Carro (marca / modelo)</label><input placeholder="Porsche 911"></div>
-      <div class="field"><label data-i18n="ct.message">Mensagem</label><textarea rows="5" data-i18n-ph="ct.messagePh" placeholder="O que procura?"></textarea></div>
-      <button class="submit" data-i18n="ct.send">Enviar pedido</button>
-    </form>
+  <div class="card formcard">
+    <iframe class="ghlform" data-ddlang="pt"
+      src="https://api.leadconnectorhq.com/widget/form/vBOAexk0WKhJIqEKf0UV"
+      id="inline-vBOAexk0WKhJIqEKf0UV"
+      data-layout="{'id':'INLINE'}"
+      data-trigger-type="alwaysShow" data-trigger-value=""
+      data-activation-type="alwaysActivated" data-activation-value=""
+      data-deactivation-type="neverDeactivate" data-deactivation-value=""
+      data-form-name="Detail Department Website (Portuguese)"
+      data-height="739"
+      data-layout-iframe-id="inline-vBOAexk0WKhJIqEKf0UV"
+      data-form-id="vBOAexk0WKhJIqEKf0UV"
+      data-cookie-consent="true" data-cookie-consent-provider="auto"
+      title="Detail Department Website (Portuguese)"></iframe>
+    <iframe class="ghlform" data-ddlang="en" hidden
+      src="https://api.leadconnectorhq.com/widget/form/S3azWnO9JhpbOjK2N2Nl"
+      id="inline-S3azWnO9JhpbOjK2N2Nl"
+      data-layout="{'id':'INLINE'}"
+      data-trigger-type="alwaysShow" data-trigger-value=""
+      data-activation-type="alwaysActivated" data-activation-value=""
+      data-deactivation-type="neverDeactivate" data-deactivation-value=""
+      data-form-name="Detail Department Website (English)"
+      data-height="739"
+      data-layout-iframe-id="inline-S3azWnO9JhpbOjK2N2Nl"
+      data-form-id="S3azWnO9JhpbOjK2N2Nl"
+      data-cookie-consent="true" data-cookie-consent-provider="auto"
+      title="Detail Department Website (English)"></iframe>
   </div>
 </div>
 
@@ -114,7 +136,8 @@ let LANG='pt';try{const s=localStorage.getItem('dd_lang');if(s==='pt'||s==='en')
 function applyI18n(){document.documentElement.lang=LANG;
   document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(I18N[k])el.innerHTML=I18N[k][LANG];});
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.getAttribute('data-i18n-ph');if(I18N[k])el.setAttribute('placeholder',I18N[k][LANG]);});
-  document.querySelectorAll('#langtog button').forEach(b=>b.classList.toggle('on',b.dataset.lang===LANG));}
+  document.querySelectorAll('#langtog button').forEach(b=>b.classList.toggle('on',b.dataset.lang===LANG));
+  document.querySelectorAll('.ghlform').forEach(f=>{f.hidden=f.dataset.ddlang!==LANG;});}
 function setLang(l){LANG=l;try{localStorage.setItem('dd_lang',l);}catch(e){}applyI18n();}
 document.getElementById('langtog').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.lang);});
 applyI18n();
@@ -134,5 +157,6 @@ function fit(){const r=cv.getBoundingClientRect();cv.width=Math.round(r.width);c
 new ResizeObserver(fit).observe(cv);fit();requestAnimationFrame(draw);
 </script>
 <style id="wa-css">.wa-float{position:fixed;right:18px;bottom:18px;z-index:75;width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.4);text-decoration:none;transition:transform .2s,box-shadow .2s}.wa-float:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 32px rgba(37,211,102,.5)}@media(prefers-reduced-motion:reduce){.wa-float{transition:none}}</style><a class="wa-float" href="https://wa.me/351916729101" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.359.101 11.943c0 2.096.549 4.142 1.595 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.58 0 11.94-5.359 11.943-11.945a11.864 11.864 0 00-3.416-8.4z"/></svg></a>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
 </html>

@@ -24,7 +24,7 @@ Last updated: 2026-11-27.
 ---
 
 ## B. Functional work (us — mostly ready to build)
-- [ ] **Working contact form** — currently submits nowhere. Needs a backend (Formspree or host email).
+- [x] **Working contact form** — ✅ DONE. Replaced the dummy form with **two GoHighLevel forms** (PT `vBOAexk0WKhJIqEKf0UV` + EN `S3azWnO9JhpbOjK2N2Nl`), styled in charcoal/gold, embedded in the contact card. The page's language toggle shows the matching-language form; enquiries route into the GHL pipeline. **Note:** the GHL iframe loads on the live site + bundle, but NOT in the Claude artifact preview (its sandbox blocks third-party embeds) — test the form on the GitHub Pages URL. Confirmation message is set in GHL per form (Settings → On Submit).
 - [ ] **WhatsApp + call buttons** — wire "Marcar avaliação" and add a floating WhatsApp button. *(Needs the WhatsApp number from item 5.)*
 - [ ] **Google Maps embed** on the Contact page (replace the decorative dotted map). *(Needs the address.)*
 
