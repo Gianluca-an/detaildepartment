@@ -29,10 +29,10 @@ Last updated: 2026-11-27.
 - [ ] **Google Maps embed** on the Contact page (replace the decorative dotted map). *(Needs the address.)*
 
 ## C. Legal (Portugal / RGPD)
-- [ ] Cookie consent banner.
-- [ ] Privacidade + Cookies pages (real content).
-- [ ] NIF + company name in footer. *(Needs item 5.)*
-- [ ] Livro de Reclamações link — already present.
+- [x] **Cookie consent banner** — ✅ bilingual (PT/EN) banner on every page, Accept/Reject, stores choice in `dd_cookie_consent`, links to the Cookies page. *(Informative/notice style; it does not hard-block the GHL form, which is treated as functional. Can be upgraded to consent-gated if needed.)*
+- [x] **Privacidade + Cookies pages** — ✅ built (`privacidade.html`, `cookies.html`), bilingual, charcoal/gold, linked from footers + banner. Cover the GHL form, hosting, Google Fonts; state no analytics/ads cookies. **Template — not legal advice.**
+- [ ] **NIF + legal company name** — still needed. Placeholders `[NOME LEGAL DA EMPRESA]` / `[NIF]` in the privacy page + `NIF 000 000 000` in footers. Client to provide; then swap in. *(If analytics/pixel added later, update both legal pages + banner.)*
+- [x] Livro de Reclamações link — already present.
 
 ## D. SEO & sharing (us — ready to build)
 - [ ] Real page titles + meta descriptions (PT/EN), targeting "detalhe automóvel Lisboa" etc.
