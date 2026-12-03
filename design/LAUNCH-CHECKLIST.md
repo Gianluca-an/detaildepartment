@@ -12,7 +12,7 @@ Last updated: 2026-11-27.
 | 1 | **Photos** | IN PROGRESS. ✅ **Works page done** — 14 real photos (incl. a jet for SKY) extracted from client's CapCut video, graded + placed in the 3D orbit gallery. Raw stills saved in `design/photos/raw/`, graded in `design/photos/works/`. **Still needed:** studio/process page photos, founder portrait, landing-page filmstrip photos, true before/after pairs (none in batch 1). | Client → us |
 | 1b | **Service video clips** — one looping clip per process on the Process page's left preview panel | ✅ **DONE.** All 4 processes now carry a muted, looping **portrait reel** (9:16): Interior (steam-clean), Exterior (foam wash), Restoration (taped polisher), Correction + Ceramic (DA polisher). Vertical phone clips compressed to 540×960 H.264, audio stripped, poster frames embedded. Preview panel rebuilt as a reel frame. Raw + compressed clips in `design/photos/` workflow via CapCut Drive links. Dev `.tag` markers also removed from all pages. | ✅ |
 | 2 | **Hero video** — short 10–20s treated clip for homepage top | Client will send later. | Client |
-| 3 | **Studio / Founder** — photo of **Luis + the crew** for the Estúdio page (plus first name, 3–4 sentence story, optional signature; replaces `[Nome]` placeholder) | ⏳ WAITING on the Luis + crew photo from client. Build the Estúdio page once it lands. | Client → us |
+| 3 | **Studio / Founder** — photo of **Luis + the crew** for the Estúdio page (plus first name, 3–4 sentence story, optional signature) | ✅ **Launch-safe version live.** Estúdio + home about-teaser reframed around the studio (nameless headline, branded logo panels instead of empty portrait boxes, real IG link) — no placeholders. **Still want (non-blocking):** Luis + crew photo + founder name to restore the personal version. | Client → us |
 | 4 | **Prices** | **DECISION: NO prices displayed.** Premium/luxury positioning — pricing is quote-on-assessment, shown through the site's feel, not numbers. *(This reverses the earlier "a partir de €…" spec.)* | ✅ Decided |
 | 5 | **Contacts** | Mostly DONE & wired into site. ✅ WhatsApp +351 916 729 101 · ✅ Call +351 966 196 616 · ✅ Email mrcaploures@gmail.com · ✅ Address R. São Tomé 25, 2685-373 Prior Velho · ✅ Instagram @mrcaploures · ✅ Facebook /mrcaploures. **Still needed:** NIF + company name (footer), opening hours, confirm pick-up/drop-off offered. | Client → us |
 
@@ -45,11 +45,11 @@ Last updated: 2026-11-27.
 - [ ] Image optimization + lazy-load once real photos arrive.
 
 ## F. Production build & hosting
-- [ ] Decide: keep polished static HTML, or do the Next.js production build (editable content).
-- [ ] Domain: `detaildepartment.pt` is **Expired**, with two **Pending** registrations on Dominios.pt — resolve/activate (check Billing, confirm which registration is valid with Support).
-- [ ] Hosting: no plan yet on Dominios.pt — buy an Alojamento plan (cPanel) **or** point the domain at a free host (Cloudflare/GitHub Pages).
-- [ ] SSL (https) once hosted.
-- [ ] Chosen theme to publish: **Charcoal** (black + gold). Grey variants kept as reference.
+- [x] **Hosting:** GitHub Pages serving the charcoal site at the `docs/` root (free).
+- [x] **Domain:** `detaildepartment.pt` active. DNS moved to **Cloudflare** (NS `kianchau`/`monroe.ns.cloudflare.com`) after Domínios.pt's panel wouldn't save records. Apex A → GitHub IPs, `www` → `gianluca-an.github.io`, all **DNS-only (grey cloud)**. `docs/CNAME` = `detaildepartment.pt`.
+- [~] **SSL:** GitHub auto-provisioning the Let's Encrypt cert (15 min–1 h after CNAME). Once issued, in **GitHub → Settings → Pages**, tick **Enforce HTTPS** (manual, one-time).
+- [ ] Decide later: keep polished static HTML, or do the Next.js production build (editable content).
+- [x] Chosen theme published: **Charcoal** (black + gold). Grey variants kept as reference at `/colours.html`.
 
 ---
 
