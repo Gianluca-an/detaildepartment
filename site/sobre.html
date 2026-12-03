@@ -46,6 +46,7 @@ nav .cta-pill{background:var(--gold);color:var(--void);border-radius:999px;paddi
    linear-gradient(180deg,#0e0c0a,#040404)}
 .ar::after{content:"";position:absolute;inset:0;box-shadow:inset -40px 0 80px -40px rgba(201,162,75,.18)}
 .ar .lbl{position:absolute;left:18px;bottom:16px;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.ar{display:grid;place-items:center}.arbadge{font-size:22px;opacity:.85}
 @media(max-width:900px){.ar{aspect-ratio:3/4;max-height:60vh}}
 footer{border-top:1px solid var(--line)}
 .flegal{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;padding:24px clamp(20px,5vw,56px);font-size:.74rem;font-weight:300;color:var(--muted)}
@@ -72,19 +73,19 @@ footer{border-top:1px solid var(--line)}
 
 <section class="ah">
   <div class="al">
-    <div class="eyebrow" data-i18n="ab.eyebrow">O Fundador</div>
-    <h1><span class="a" data-i18n="ab.h1a">Olá, sou o [Nome].</span><span class="b" data-i18n="ab.h1b">Prazer em conhecê-lo.</span></h1>
+    <div class="eyebrow" data-i18n="ab.eyebrow">O Estúdio</div>
+    <h1><span class="a" data-i18n="ab.h1a">Um estúdio de um só homem.</span><span class="b" data-i18n="ab.h1b">Um carro de cada vez.</span></h1>
     <div class="body">
       <p data-i18n="ab.p1">Há mais de dez anos que trato de carros, mas comecei como entusiasta, na garagem de casa, a passar horas num único painel até ficar perfeito. Foi aí que percebi uma coisa: detalhe não é limpeza, é respeito pela máquina.</p>
       <p data-i18n="ab.p2">Hoje giro um estúdio de um só homem, na Grande Lisboa, sem pressas, sem atalhos e um carro de cada vez. Só mãos, luz, produtos profissionais e a obsessão de entregar cada viatura melhor do que saiu de fábrica.</p>
     </div>
     <div class="connect">
       <span data-i18n="ab.follow">Siga o estúdio em</span>
-      <a href="https://instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      <a href="https://www.instagram.com/mrcaploures/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
     </div>
-    <div class="sign">Detail Department<small data-i18n="ab.sign">Assinatura e nome real do fundador entram aqui</small></div>
+    <div class="sign">Detail Department<small data-i18n="ab.sign">Grande Lisboa · Portugal</small></div>
   </div>
-  <div class="ar"><span class="lbl" data-i18n="ab.portrait">Retrato do fundador · imagem real (P&B)</span></div>
+  <div class="ar"><span class="logobadge arbadge"><span class="l1">DETAIL</span><span class="l2">DEPARTMENT</span></span><span class="lbl" data-i18n="ab.portrait">ROAD · SEA · SKY</span></div>
 </section>
 
 <footer>
@@ -96,14 +97,14 @@ const I18N={
   'nav.servicos':{pt:'Serviços',en:'Services'},'nav.processo':{pt:'Processo',en:'Process'},
   'nav.trabalhos':{pt:'Trabalhos',en:'Work'},'nav.estudio':{pt:'Estúdio',en:'Studio'},
   'nav.contacto':{pt:'Contacto',en:'Contact'},'nav.cta':{pt:'Marcar avaliação',en:'Book an assessment'},
-  'ab.eyebrow':{pt:'O Fundador',en:'The Founder'},
-  'ab.h1a':{pt:'Olá, sou o [Nome].',en:"Hi, I'm [Name]."},
-  'ab.h1b':{pt:'Prazer em conhecê-lo.',en:'Pleasure to meet you.'},
+  'ab.eyebrow':{pt:'O Estúdio',en:'The Studio'},
+  'ab.h1a':{pt:'Um estúdio de um só homem.',en:'A one-man studio.'},
+  'ab.h1b':{pt:'Um carro de cada vez.',en:'One car at a time.'},
   'ab.p1':{pt:'Há mais de dez anos que trato de carros, mas comecei como entusiasta, na garagem de casa, a passar horas num único painel até ficar perfeito. Foi aí que percebi uma coisa: detalhe não é limpeza, é respeito pela máquina.',en:'I have been working on cars for more than ten years, but I started as an enthusiast in the garage at home, spending hours on a single panel until it was perfect. That is when I understood one thing: detailing is not cleaning, it is respect for the car.'},
   'ab.p2':{pt:'Hoje giro um estúdio de um só homem, na Grande Lisboa, sem pressas, sem atalhos e um carro de cada vez. Só mãos, luz, produtos profissionais e a obsessão de entregar cada viatura melhor do que saiu de fábrica.',en:'Today I run a one-man studio in Greater Lisbon, with no rush, no shortcuts and one car at a time. Just hands, light, professional products and the obsession of delivering every car better than it left the factory.'},
   'ab.follow':{pt:'Siga o estúdio em',en:'Follow the studio on'},
-  'ab.sign':{pt:'Assinatura e nome real do fundador entram aqui',en:"The founder's signature and real name go here"},
-  'ab.portrait':{pt:'Retrato do fundador · imagem real (P&B)',en:'Founder portrait · real image (B&W)'},
+  'ab.sign':{pt:'Grande Lisboa · Portugal',en:'Greater Lisbon · Portugal'},
+  'ab.portrait':{pt:'ROAD · SEA · SKY',en:'ROAD · SEA · SKY'},
   'foot.privacy':{pt:'Privacidade',en:'Privacy'}
 };
 let LANG='pt';try{const s=localStorage.getItem('dd_lang');if(s==='pt'||s==='en')LANG=s;}catch(e){}

@@ -171,7 +171,8 @@ section{position:relative;z-index:2}
 .about .acta:hover::before{transform:translateY(-50%) scale(55)}.about .acta:hover .txt{color:var(--void)}
 .aportrait{position:relative;aspect-ratio:4/5;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:linear-gradient(150deg,#161310,#0a0908);display:flex;align-items:flex-end;padding:22px}
 .aportrait::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 30% 15%,rgba(var(--g),.14),transparent 60%)}
-.aportrait span{position:relative;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.aportrait .apcap{position:relative;z-index:1;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.apbadge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:20px;opacity:.85;z-index:1}
 
 /* FAQ */
 .faq{position:relative}
@@ -316,7 +317,7 @@ footer{background:var(--void)}
       </div>
       <a href="sobre.html" class="acta"><span class="txt" data-i18n="about.cta">Conhecer o estúdio</span></a>
     </div>
-    <div class="aportrait reveal"><span data-i18n="about.portrait">Retrato do estúdio · imagem real</span></div>
+    <div class="aportrait reveal"><span class="logobadge apbadge"><span class="l1">DETAIL</span><span class="l2">DEPARTMENT</span></span><span class="apcap" data-i18n="about.portrait">ROAD · SEA · SKY</span></div>
   </div>
 </section>
 
@@ -397,7 +398,7 @@ const I18N={
   'about.s3n':{pt:'1 a 1',en:'One to one'},
   'about.s3l':{pt:'Um carro de cada vez',en:'One car at a time'},
   'about.cta':{pt:'Conhecer o estúdio',en:'Meet the studio'},
-  'about.portrait':{pt:'Retrato do estúdio · imagem real',en:'Studio portrait · real image'},
+  'about.portrait':{pt:'ROAD · SEA · SKY',en:'ROAD · SEA · SKY'},
   'faq.eyebrow':{pt:'Perguntas frequentes',en:'Frequently asked questions'},
   'faq.title':{pt:'Respondemos às suas <em>dúvidas.</em>',en:'We answer your <em>questions.</em>'},
   'faq.body':{pt:'Tudo o que precisa de saber para dar o próximo passo.',en:'Everything you need to know to take the next step.'},
