@@ -44,8 +44,8 @@ h1{font-family:Fraunces;font-weight:500;letter-spacing:-.02em;font-size:clamp(2.
 .submit{position:relative;z-index:1;background:#f2efe9;color:#0b0a09;border:none;border-radius:8px;padding:14px 28px;font-family:inherit;font-size:.9rem;font-weight:600;cursor:pointer;transition:.25s}
 .submit:hover{background:var(--gold);box-shadow:0 0 34px rgba(var(--g),.4)}
 .formcard{padding:0}
+.ghlwrap[hidden]{display:none!important}
 .ghlform{width:100%;height:760px;border:none;display:block;background:#060605}
-.ghlform[hidden]{display:none}
 @media(max-width:600px){.ghlform{height:1000px}}
 footer{border-top:1px solid var(--line)}
 .flegal{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;padding:24px clamp(20px,5vw,56px);font-size:.74rem;font-weight:300;color:var(--muted)}
@@ -84,7 +84,7 @@ footer{border-top:1px solid var(--line)}
     <div class="mapwrap"><canvas id="map" width="600" height="320"></canvas><div class="pinlabel" id="pinlabel" data-i18n="ct.pin">Estamos aqui · Prior Velho</div></div>
   </div>
   <div class="card formcard">
-    <iframe class="ghlform" data-ddlang="pt"
+    <div class="ghlwrap" data-ddlang="pt"><iframe class="ghlform"
       src="https://api.leadconnectorhq.com/widget/form/vBOAexk0WKhJIqEKf0UV"
       id="inline-vBOAexk0WKhJIqEKf0UV"
       data-layout="{'id':'INLINE'}"
@@ -96,8 +96,8 @@ footer{border-top:1px solid var(--line)}
       data-layout-iframe-id="inline-vBOAexk0WKhJIqEKf0UV"
       data-form-id="vBOAexk0WKhJIqEKf0UV"
       data-cookie-consent="true" data-cookie-consent-provider="auto"
-      title="Detail Department Website (Portuguese)"></iframe>
-    <iframe class="ghlform" data-ddlang="en" hidden
+      title="Detail Department Website (Portuguese)"></iframe></div>
+    <div class="ghlwrap" data-ddlang="en" hidden><iframe class="ghlform"
       src="https://api.leadconnectorhq.com/widget/form/S3azWnO9JhpbOjK2N2Nl"
       id="inline-S3azWnO9JhpbOjK2N2Nl"
       data-layout="{'id':'INLINE'}"
@@ -109,7 +109,7 @@ footer{border-top:1px solid var(--line)}
       data-layout-iframe-id="inline-S3azWnO9JhpbOjK2N2Nl"
       data-form-id="S3azWnO9JhpbOjK2N2Nl"
       data-cookie-consent="true" data-cookie-consent-provider="auto"
-      title="Detail Department Website (English)"></iframe>
+      title="Detail Department Website (English)"></iframe></div>
   </div>
 </div>
 
@@ -137,7 +137,7 @@ function applyI18n(){document.documentElement.lang=LANG;
   document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(I18N[k])el.innerHTML=I18N[k][LANG];});
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.getAttribute('data-i18n-ph');if(I18N[k])el.setAttribute('placeholder',I18N[k][LANG]);});
   document.querySelectorAll('#langtog button').forEach(b=>b.classList.toggle('on',b.dataset.lang===LANG));
-  document.querySelectorAll('.ghlform').forEach(f=>{f.hidden=f.dataset.ddlang!==LANG;});}
+  document.querySelectorAll('.ghlwrap').forEach(w=>{w.hidden=w.dataset.ddlang!==LANG;});}
 function setLang(l){LANG=l;try{localStorage.setItem('dd_lang',l);}catch(e){}applyI18n();}
 document.getElementById('langtog').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.lang);});
 applyI18n();
